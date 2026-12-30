@@ -1,0 +1,22 @@
+# Virtuální prostředí
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Testování
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Automaticky generované soubory
+elo.json
+elo_matches.csv
+elo_ranking.csv
+home_advantage.csv
+*.tmp
